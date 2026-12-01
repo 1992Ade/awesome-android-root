@@ -64,6 +64,7 @@ Magisk/KernelSU/LSPosed modules.
 - **[Google Shortcuts Launcher](https://github.com/WSTxda/Google-Shortcuts-Launcher)** - Adds shortcuts to Google app features in the launcher app drawer. `FOSS`
 - **[HyperDesk](https://github.com/LuigiColantuono/HyperDesk)** - Applies icon packs and per-app icons to HyperOS and POCO launchers, and tweaks launcher and System UI visuals. HyperOS 2+; some hooks depend on the ROM build. `FOSS` `[LSP]`
 - **[HyperStack](https://github.com/cramqin/HyperStack)** - Enables widget stacking on HyperOS 4 V8 launchers by flipping a hidden launcher preference. `FOSS`
+- **[Launcher Injector](https://github.com/1992Ade/launcher-injector)** - An Xposed module (LSPosed / Vector) that makes any Android activity, including activities of system apps, show up in the launcher's app drawer. No APK patching, no broken signatures. `FOSS` `[LSP]`
 - **[Launcher3 QuickLaunch](https://github.com/hddq/launcher3-quicklaunch)** - Lets you press Enter in Launcher3's app drawer search to instantly launch the first search result. `FOSS` `[LSP]`
 - **[One UI Home 31](https://github.com/reiryuki/One-UI-Home-31-Magisk-Module)** - Ports Samsung's One UI Home launcher (target SDK 31) to non-One UI ROMs as a system module. Requires the One UI Core module; Android 8.0 to 12.1, not for Samsung devices. `Proprietary` `[M]` `[K]` `[A]`
 - **[OnePlusPlusLauncher](https://github.com/oenderg/OnePlusPlusLauncher)** - Adds search autofocus, keyboard launch and fuzzy matching to OnePlus System Launcher 16.6.9. `FOSS` `[LSP]`
